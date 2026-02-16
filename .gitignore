@@ -1,0 +1,29 @@
+# =========================
+# Node.js
+# =========================
+node_modules/
+package-lock.json
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+!.env.example
+
+# Screenshots / Videos
+test-results/
+screenshots/
+videos/
+*.png
+*.webm
+
+# =========================
+# Cucumber
+# =========================
+reports/
+cucumber-report/
+cucumber-html-report/
+*.json
+
+auth.json
