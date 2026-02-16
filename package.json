@@ -1,0 +1,24 @@
+{
+  "name": "playwright-cucumber-framework",
+  "version": "1.0.0",
+  "description": "Playwright Cucumber OrangeHRM Automation",
+  "main": "index.js",
+  "scripts": {
+    "pretest": "rimraf reports test-results",
+    "test": "cucumber-js --require-module ts-node/register --require src/steps/**/*.ts --require src/support/**/*.ts",
+    "report": "ts-node src/utils/report.ts",
+    "test:report": "npm run test && npm run report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@playwright/test": "^1.46.0",
+    "@types/node": "^20.0.0",
+    "playwright": "^1.46.0",
+    "rimraf": "^5.0.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,470 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "dashboard;verify-all-dashboard-sections-are-visible",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Verify all dashboard sections are visible",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 346913435
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on login page",
+            "match": {
+              "location": "src/steps/login.steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12834239965
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user logs in",
+            "match": {
+              "location": "src/steps/login.steps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2004394596
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "user should land on dashboard page",
+            "match": {
+              "location": "src/steps/login.steps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15434477
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 9,
+            "name": "user is on dashboard page",
+            "match": {
+              "location": "src/steps/dashboard.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 161725
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "dashboard should display all sections",
+            "match": {
+              "location": "src/steps/dashboard.steps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2144206416
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 31675348
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "dashboard",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Dashboard",
+    "tags": [],
+    "uri": "features/dashboard.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login;successful-login",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Successful login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 158823218
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "user is on login page",
+            "match": {
+              "location": "src/steps/login.steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 10652093396
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "user logs in",
+            "match": {
+              "location": "src/steps/login.steps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2002592376
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "user should land on dashboard page",
+            "match": {
+              "location": "src/steps/login.steps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 13618813
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 27117937
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@smoke",
+            "line": 1
+          },
+          {
+            "name": "@login",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "login",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Login",
+    "tags": [
+      {
+        "name": "@smoke",
+        "line": 1
+      },
+      {
+        "name": "@login",
+        "line": 1
+      }
+    ],
+    "uri": "features/login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "my-info-page-navigation-&-personal-details-verification;navigate-to-personal-details-section",
+        "keyword": "Scenario",
+        "line": 9,
+        "name": "Navigate to Personal Details section",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 173551197
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on login page",
+            "match": {
+              "location": "src/steps/login.steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11966721958
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user logs in",
+            "match": {
+              "location": "src/steps/login.steps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2002200663
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "user should land on dashboard page",
+            "match": {
+              "location": "src/steps/login.steps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12480817
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "user clicks on My Info menu",
+            "match": {
+              "location": "src/steps/myprofile.steps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7717889283
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "My Info page should be displayed",
+            "match": {
+              "location": "src/steps/myprofile.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2928411774
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 31869447
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@personal-navigation",
+            "line": 8
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "my-info-page-navigation-&-personal-details-verification;verify-personal-details-fields-are-visible",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Verify Personal Details fields are visible",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 164224089
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on login page",
+            "match": {
+              "location": "src/steps/login.steps.ts:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 15158419391
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user logs in",
+            "match": {
+              "location": "src/steps/login.steps.ts:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2001574100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "user should land on dashboard page",
+            "match": {
+              "location": "src/steps/login.steps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9527721
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "user clicks on My Info menu",
+            "match": {
+              "location": "src/steps/myprofile.steps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8262938062
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "Personal Details section should be visible",
+            "match": {
+              "location": "src/steps/myprofile.steps.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3942178899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "First Name field should be visible",
+            "match": {
+              "location": "src/steps/myprofile.steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4882346899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "Middle Name field should be visible",
+            "match": {
+              "location": "src/steps/myprofile.steps.ts:28"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6611600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "Last Name field should be visible",
+            "match": {
+              "location": "src/steps/myprofile.steps.ts:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7673991
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "Employee Id field should be visible",
+            "match": {
+              "location": "src/steps/myprofile.steps.ts:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3450413
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "Gender Radio Button should be visible",
+            "match": {
+              "location": "src/steps/myprofile.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3305473
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 24310868
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@personal-validation",
+            "line": 13
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "my-info-page-navigation-&-personal-details-verification",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "My Info Page Navigation & Personal Details Verification",
+    "tags": [],
+    "uri": "features/myprofile.feature"
+  }
+]
